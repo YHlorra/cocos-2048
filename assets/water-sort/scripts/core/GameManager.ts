@@ -299,8 +299,8 @@ function sanitizeTubes(value: unknown, field: string): TubeState[] {
 }
 
 function sanitizeMoveCount(value: unknown): number {
-  if (!Number.isInteger(value) || value < 0) throw new Error('snapshot: invalid move count');
-  return value;
+  if (!Number.isInteger(value) || (value as number) < 0) throw new Error('snapshot: invalid move count');
+  return value as number;
 }
 
 function sanitizeHistory(value: unknown, tubeCount: number): MoveRecord[] {
@@ -381,5 +381,5 @@ function countColors(tubes: TubeState[]): Map<Color, number> {
 }
 
 function isColor(value: unknown): value is Color {
-  return typeof value === 'string' && ALL_COLORS.includes(value as Color);
+  return typeof value === 'string' && (ALL_COLORS as Color[]).indexOf(value as Color) !== -1;
 }
