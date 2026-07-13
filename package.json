@@ -1,0 +1,28 @@
+{
+  "name": "cocos-2048",
+  "version": "0.1.0",
+  "description": "Two small puzzle games (2048 and Water Sort) built with Cocos Creator 3.8.8 and TypeScript, sharing one runtime with a single in-game menu.",
+  "license": "MIT",
+  "author": "cocos-2048 contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YHlorra/cocos-2048.git"
+  },
+  "homepage": "https://github.com/YHlorra/cocos-2048#readme",
+  "bugs": {
+    "url": "https://github.com/YHlorra/cocos-2048/issues"
+  },
+  "keywords": [
+    "cocos-creator",
+    "cocos",
+    "game",
+    "typescript",
+    "2048",
+    "water-sort",
+    "puzzle"
+  ],
+  "uuid": "771dd699-62a6-479d-9d72-f570550462e7",
+  "creator": {
+    "version": "3.8.8"
+  }
+}

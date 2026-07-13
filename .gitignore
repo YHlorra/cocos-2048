@@ -1,0 +1,31 @@
+# Cocos Creator 3D Project
+library/
+temp/
+local/
+build/
+profiles/
+native
+# NPM
+node_modules/
+
+# Deepwork progress (local only)
+.slim/deepwork/
+
+# VSCode
+.vscode/
+
+# WebStorm
+.idea/
+
+# IDE / Agent scratch (local-only)
+.claude/
+.opencode/
+.omc/
+.trae/
+
+# Local-only research prototypes
+prototypes/
+
+# Internal AI / agent handoff docs (kept locally, not for the public repo)
+AGENTS.md
+openspec/
